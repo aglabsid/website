@@ -17,9 +17,10 @@ const t = useTranslations(locale)
 
 const projectEntries = await getCollection('projects')
 const projects = projectEntries
-  .sort((a, b) => a.data.order - b.data.order)
+  .sort((a, b) => b.data.order - a.data.order)
   .map(({ id, data }) => ({
     id,
+    order: data.order,
     title: data.title,
     description: data.description[locale],
     tags: data.tags,

@@ -1,0 +1,10 @@
+{
+  "order": 5,
+  "title": "Paper Bomb War",
+  "description": {
+    "en": "A childhood pen-and-paper bomb battle turned into a web game for two players. Tap your side and the bomb lands on your opponent's, on one device or online.",
+    "id": "Game perang bom di atas kertas dari masa kecil, sekarang jadi game web buat 2 pemain. Ketuk areamu, bom jatuh di sisi lawan, bisa di satu perangkat atau online."
+  },
+  "tags": ["Game", "React", "WebSocket", "Multiplayer"],
+  "href": "https://bomb.aglabs.id/"
+}

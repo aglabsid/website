@@ -7,6 +7,7 @@ import { useTranslations, type Locale } from '../i18n/ui'
 
 interface Project {
   id: string
+  order: number
   title: string
   description: string
   tags: string[]
@@ -56,7 +57,7 @@ export default function ProjectsSection({ projects, locale }: Props) {
           transition={{ duration: 0.5 }}
           className="border-border bg-border grid gap-[2px] border-2 sm:grid-cols-2 lg:grid-cols-3"
         >
-          {projects.map((project, i) => {
+          {projects.map((project) => {
             const cellBase =
               'bg-secondary-background flex h-full flex-col justify-between gap-6 p-6 transition-colors'
             const inner = (
@@ -64,7 +65,7 @@ export default function ProjectsSection({ projects, locale }: Props) {
                 <div>
                   <div className="mb-4 flex items-start justify-between gap-3">
                     <span className="text-foreground/40 text-xs font-bold tabular-nums">
-                      P-{String(i + 1).padStart(2, '0')}
+                      P-{String(project.order).padStart(2, '0')}
                     </span>
                     {project.href && (
                       <ArrowUpRight
